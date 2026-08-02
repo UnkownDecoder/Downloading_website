@@ -135,7 +135,7 @@ ZenX/
 ## Clone Repository
 
 ```bash
-git clone https://github.com/your-username/ZenX.git
+git clone https://github.com/DecoderxVishal/ZenX.git
 ```
 
 ```
