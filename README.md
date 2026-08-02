@@ -58,10 +58,6 @@ Built with **React**, **Node.js**, **Express**, **Tailwind CSS**, and **yt-dlp**
 - Pinterest
 - Reddit
 - TikTok
-- Vimeo
-- Dailymotion
-- SoundCloud
-- Many more...
 
 ### ⚡ Performance
 - Fast backend processing
